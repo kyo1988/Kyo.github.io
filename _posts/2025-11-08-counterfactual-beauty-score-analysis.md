@@ -11,13 +11,13 @@ description: "Counterfactual analysis reveals dramatic APM score changes from ey
 ## Series Navigation
 
 **Beauty Pipeline Analysis Series**:
-- [Cultural Beauty Standards Analysis](/research/2025/10/11/cultural-beauty-standards-analysis.html) (Week 2)
-- [Skin-Body Correlation Study](/research/2025/10/18/skin-body-correlation-study.html) (Week 4)
-- [Closed-Loop Optimization](/research/2025/10/25/closed-loop-optimization-beauty-ai.html) (Week 6)
-- [LoRA Cultural Consistency](/research/2025/11/01/lora-cultural-consistency-analysis.html) (Week 8)
+- [Cultural Beauty Standards Analysis]({{ site.baseurl }}/research/2025/10/11/cultural-beauty-standards-analysis.html) (Week 2)
+- [Skin-Body Correlation Study]({{ site.baseurl }}/research/2025/10/18/skin-body-correlation-study.html) (Week 4)
+- [Closed-Loop Optimization]({{ site.baseurl }}/research/2025/10/25/closed-loop-optimization-beauty-ai.html) (Week 6)
+- [LoRA Cultural Consistency]({{ site.baseurl }}/research/2025/11/01/lora-cultural-consistency-analysis.html) (Week 8)
 - **Counterfactual Beauty Analysis** ← Current (Week 10)
-- [Reproducibility & Uncertainty](/research/2025/11/15/reproducibility-uncertainty-beauty-ai.html) (Week 12)
-- [Strategic Summary](/research/2025/11/22/beauty-pipeline-strategic-summary.html) (Week 14)
+- [Reproducibility & Uncertainty]({{ site.baseurl }}/research/2025/11/15/reproducibility-uncertainty-beauty-ai.html) (Week 12)
+- [Strategic Summary]({{ site.baseurl }}/research/2025/11/22/beauty-pipeline-strategic-summary.html) (Week 14)
 
 ## Governing Thought
 
