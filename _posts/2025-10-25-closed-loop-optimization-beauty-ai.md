@@ -5,8 +5,12 @@ date: 2025-10-25 10:00:00 +0900
 categories: [AI, Computer Vision, Research]
 tags: [Beauty AI, Optimization, Statistical Analysis, Mobile AI, 2D-only]
 permalink: /research/2025/10/25/closed-loop-optimization-beauty-ai.html
-description: "Closed-loop analysis reveals AI's remarkable individual feature optimization (78% success) but fundamental limitations in holistic harmony (45% success), demonstrating both capabilities and constraints."
+description: "Under review. The figures in this post are not verified and should not be cited."
 ---
+
+> **Under review**
+>
+> The figures in this post are not verified. Please do not cite them or use them for decisions. The method states a maximum of 5 iterations, but the results report an average of 6.8 iterations for holistic optimization. Both cannot be true. This post does not link to the underlying data or code.
 
 ## Series Navigation
 
@@ -144,7 +148,7 @@ We scientifically demonstrated AI's individual feature optimization capabilities
 
 ## Data Availability
 
-**Public Data**: Optimization success rates, convergence patterns, and failure classifications are publicly available for research purposes.
+**Public Data**: This post contains summary figures only. The underlying data and code have not been published with it.
 
 **Private Data**: Individual generated faces, personal identifiers, and raw optimization data remain confidential.
 

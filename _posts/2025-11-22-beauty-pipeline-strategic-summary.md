@@ -5,8 +5,12 @@ date: 2025-11-22 10:00:00 +0900
 categories: [AI, Computer Vision, Research]
 tags: [Beauty AI, Strategic Analysis, Statistical Analysis, Mobile AI, 2D-only]
 permalink: /research/2025/11/22/beauty-pipeline-strategic-summary.html
-description: "Strategic summary of 14-week beauty science research: 98% success rate, ICC(2,1)=0.87 reproducibility, cultural diversity validation, and roadmap for AI beauty applications."
+description: "Under review. The figures in this post are not verified and should not be cited."
 ---
+
+> **Under review**
+>
+> The figures in this post are not verified. Please do not cite them or use them for decisions. This summary lists a relationship between skin quality and body proportions as a key finding, but the study it refers to contained no skin data. It also gives two different reproducibility values, 0.85 and 0.87. This post does not link to the underlying data or code.
 
 ## Series Navigation
 
@@ -153,7 +157,7 @@ This analysis reflects on the **14-week beauty science journey**, examining what
 
 ## Data Availability & Reproducibility
 
-**Public Data**: All summary statistics, correlation matrices, and reproducibility metrics are publicly available for research and educational purposes.
+**Public Data**: This post contains summary figures only. The underlying data and code have not been published with it.
 
 **Private Data**: Individual measurements, personal identifiers, and raw image data remain confidential to protect privacy.
 
