@@ -5,8 +5,12 @@ date: 2025-11-01 10:00:00 +0900
 categories: [AI, Computer Vision, Research]
 tags: [Beauty AI, LoRA, Cultural Analysis, Statistical Analysis, Mobile AI, 2D-only]
 permalink: /research/2025/11/01/lora-cultural-consistency-analysis.html
-description: "LoRA training demonstrates AI's ability to learn cultural beauty principles, achieving 24% improvement in facial consistency and 28% improvement in cultural accuracy."
+description: "Under review. The figures in this post are not verified and should not be cited."
 ---
+
+> **Under review**
+>
+> The figures in this post are not verified. Please do not cite them or use them for decisions. The figures have not been re-checked against the original runs, and other posts in the series contain values that contradict each other. This post does not link to the underlying data or code.
 
 ## Series Navigation
 
@@ -139,7 +143,7 @@ LoRA (Low-Rank Adaptation) training analyzed how AI learns and applies beauty pr
 
 ## Data Availability
 
-**Public Data**: Consistency improvements, cultural accuracy metrics, and training configurations are publicly available for research purposes.
+**Public Data**: This post contains summary figures only. The underlying data and code have not been published with it.
 
 **Private Data**: Individual generated faces, training datasets, and personal identifiers remain confidential.
 

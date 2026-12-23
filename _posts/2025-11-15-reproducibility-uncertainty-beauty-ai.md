@@ -5,8 +5,12 @@ date: 2025-11-15 10:00:00 +0900
 categories: [AI, Computer Vision, Research]
 tags: [Beauty AI, Reproducibility, Uncertainty, Statistical Analysis, Mobile AI, 2D-only]
 permalink: /research/2025/11/15/reproducibility-uncertainty-beauty-ai.html
-description: "Reproducibility analysis achieves ICC(2,1)=0.87 with 95% confidence interval [0.82-0.91], demonstrating reliable beauty measurement with quantified uncertainty sources."
+description: "Under review. The figures in this post are not verified and should not be cited."
 ---
+
+> **Under review**
+>
+> The figures in this post are not verified. Please do not cite them or use them for decisions. The method is labelled ICC(2,1) but described as a two-way mixed consistency model, which is ICC(3,1). The two answer different questions, so the reported values cannot be interpreted until the calculation is checked. This post does not link to the underlying data or code.
 
 ## Series Navigation
 
@@ -138,7 +142,7 @@ Reproducibility testing and uncertainty quantification examined the scientific r
 
 ## Data Availability
 
-**Public Data**: Reproducibility scores, uncertainty quantifications, and quality impact metrics are publicly available for research purposes.
+**Public Data**: This post contains summary figures only. The underlying data and code have not been published with it.
 
 **Private Data**: Individual measurements, personal identifiers, and raw reproducibility data remain confidential.
 

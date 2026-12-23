@@ -5,8 +5,12 @@ date: 2025-11-08 10:00:00 +0900
 categories: [AI, Computer Vision, Research]
 tags: [Beauty AI, Counterfactual Analysis, Statistical Analysis, Mobile AI, 2D-only]
 permalink: /research/2025/11/08/counterfactual-beauty-score-analysis.html
-description: "Counterfactual analysis reveals dramatic APM score changes from eye area modifications: Canthal Tilt changes show +21%/-11% impact, demonstrating the power of subtle facial adjustments."
+description: "Under review. The figures in this post are not verified and should not be cited."
 ---
+
+> **Under review**
+>
+> The figures in this post are not verified. Please do not cite them or use them for decisions. The overall effect of the canthal tilt change (+21%) is larger than the effect in every group (+18%, +15% and +12%), which an average cannot be. The baseline score also differs from the one in the first post of the series. This post does not link to the underlying data or code.
 
 ## Series Navigation
 
@@ -138,7 +142,7 @@ Counterfactual analysis explored the impact of specific facial changes on overal
 
 ## Data Availability
 
-**Public Data**: Beauty score changes, age perception shifts, and modification impact metrics are publicly available for research purposes.
+**Public Data**: This post contains summary figures only. The underlying data and code have not been published with it.
 
 **Private Data**: Individual counterfactual faces, personal identifiers, and raw modification data remain confidential.
 

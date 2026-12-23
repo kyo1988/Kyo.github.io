@@ -5,8 +5,12 @@ date: 2025-10-18 10:00:00 +0900
 categories: [AI, Computer Vision, Research]
 tags: [Beauty AI, Body Proportion, Statistical Analysis, Mobile AI, 2D-only]
 permalink: /research/2025/10/18/skin-body-correlation-study.html
-description: "Statistical analysis reveals significant correlations between body proportions (head-to-body ratio r=0.45, WHR-head ratio r=0.38) with 96.9% WHR measurement success rate using 2D-only analysis."
+description: "Under review. The figures in this post are not verified and should not be cited."
 ---
+
+> **Under review**
+>
+> The figures in this post are not verified. Please do not cite them or use them for decisions. No skin data was included in this analysis, so it says nothing about a relationship between skin and body measurements. The reported waist-to-hip ratios (mean 1.48, range 0.19 to 4.44) are not anatomically plausible, so the measurement itself is in doubt. This post does not link to the underlying data or code.
 
 ## Series Navigation
 

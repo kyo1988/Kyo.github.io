@@ -5,8 +5,12 @@ date: 2025-10-11 10:00:00 +0900
 categories: [AI, Computer Vision, Research]
 tags: [Beauty AI, Cultural Analysis, Statistical Analysis, Mobile AI, 2D-only]
 permalink: /research/2025/10/11/cultural-beauty-standards-analysis.html
-description: "AI-generated average faces reveal statistically significant cultural aesthetic patterns across three regional groups, with East Asian groups showing highest APM scores (0.75) and symmetry."
+description: "Under review. The figures in this post are not verified and should not be cited."
 ---
+
+> **Under review**
+>
+> The figures in this post are not verified. Please do not cite them or use them for decisions. The posts disagree on basic values. This post gives the East Asian group an APM score of 0.75 and the European group 0.72, while the counterfactual post uses 0.72 as the baseline for an average East Asian face. This post does not link to the underlying data or code.
 
 ## Series Navigation
 
